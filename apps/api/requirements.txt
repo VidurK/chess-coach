@@ -4,3 +4,5 @@ uvicorn[standard]==0.30.6
 httpx==0.27.2
 python-chess==1.999
 pydantic==2.9.2
+cryptography>=42
+zstandard>=0.22
